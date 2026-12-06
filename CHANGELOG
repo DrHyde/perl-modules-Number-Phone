@@ -1,3 +1,9 @@
+X.XXXX    XXXX-XX-XX
+
+- All manually-maintained modules now have the same version number
+
+- Data updates
+
 4.0012    2026-09-04
 
 - As was noted in release 4.0004 the 'noexport' flag, and all other
