@@ -75,6 +75,7 @@ WriteMakefile(
     },
     TEST_REQUIRES => {
         'Carp'              => 0,
+        'Module::Load'      => 0.36,
         'Test::Differences' => 0.62,
         'Test::More'        => '0.96',  # done_testing and subtests
         'Test2::V0'         => 0,       # we'll slowly migrate old tests to this
