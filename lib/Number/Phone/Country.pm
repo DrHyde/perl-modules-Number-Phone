@@ -5,7 +5,7 @@ use Number::Phone::Country::Data;
 
 # *_codes are global so we can mock in some tests
 use vars qw($VERSION %idd_codes %prefix_codes %number_translations);
-$VERSION = '2.00';
+our $VERSION = '2.00';
 my $use_uk = 0;
 
 sub import {
