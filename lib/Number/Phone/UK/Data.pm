@@ -5,7 +5,9 @@ use strict;
 
 use Number::Phone;
 
-our $VERSION = "2.0002";
+# MUST be in format N.NNNN, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/58
+# MUST match version in Number::Phone, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/173
+our $VERSION = '4.0012';
 
 use Data::CompactReadonly;
 use File::ShareDir;

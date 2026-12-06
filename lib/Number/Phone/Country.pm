@@ -5,7 +5,9 @@ use Number::Phone::Country::Data;
 
 # *_codes are global so we can mock in some tests
 use vars qw($VERSION %idd_codes %prefix_codes %number_translations);
-our $VERSION = '2.00';
+# MUST be in format N.NNNN, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/58
+# MUST match version in Number::Phone, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/173
+our $VERSION = '4.0012';
 my $use_uk = 0;
 
 sub import {

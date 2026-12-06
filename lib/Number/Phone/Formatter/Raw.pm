@@ -3,6 +3,10 @@ package Number::Phone::Formatter::Raw;
 use strict;
 use warnings;
 
+# MUST be in format N.NNNN, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/58
+# MUST match version in Number::Phone, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/173
+our $VERSION = '4.0012';
+
 sub format {
     my $class = shift;
     my $number = shift;

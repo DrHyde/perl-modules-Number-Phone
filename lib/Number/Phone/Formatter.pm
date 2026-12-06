@@ -3,7 +3,9 @@ package Number::Phone::Formatter;
 use strict;
 use warnings;
 
-our $VERSION = '1.0';
+# MUST be in format N.NNNN, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/58
+# MUST match version in Number::Phone, see https://github.com/DrHyde/perl-modules-Number-Phone/issues/173
+our $VERSION = '4.0012';
 
 use Number::Phone::Lib;
 
