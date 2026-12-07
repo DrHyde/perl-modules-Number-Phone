@@ -330,8 +330,8 @@ sub is_tollfree {
     # FIXME this really should be data-driven, based on US data in libphonenumber
     # https://en.wikipedia.org/wiki/Toll-free_telephone_numbers_in_the_North_American_Numbering_Plan
     # see also tests in t/nanp.t if anything changes
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     if(${$self} =~ /^(\+1)?8(00|33|44|55|66|77|88)/) { return 1; }
      else { return 0; }
 }
@@ -345,10 +345,10 @@ and some parts of 242 and 246 (Bahamas and Barbados).
 
 sub is_specialrate {
     my $self = shift;
-    # FIXME this realy should be data-driven, based on data in libphonenumber
-    # check BS and BB against libphonenumber data
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # Copied from libphonenumber
+    # FIXME this really should be data-driven instead of copied
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     if(${$self} =~ /
         ^(\+1)?
         (
@@ -390,8 +390,8 @@ sub is_personal {
     my $self = shift;
     # FIXME this really should be data-driven, based on data in libphonenumber
     # https://en.wikipedia.org/wiki/Personal_communications_service_(NANP)
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     if(${$self} =~ /
         ^(\+1)?
         (

@@ -109,6 +109,7 @@ TODO
 lib/Number/Phone/Formatter/MSISDN.pm
 t/country-level-overlays.t
 t/country-test-ie-fullfat.t
+t/versions.t
 lib/Number/Phone/StubCountry/AC.pm
 lib/Number/Phone/StubCountry/AD.pm
 lib/Number/Phone/StubCountry/AE.pm
@@ -363,4 +364,3 @@ lib/Number/Phone/StubCountry/InternationalNetworks882.pm
 lib/Number/Phone/StubCountry/InternationalNetworks883.pm
 lib/Number/Phone/StubCountry/TelecomsForDisasterRelief.pm
 lib/Number/Phone/StubCountry/InternationalPremiumRate.pm
-t/versions.t

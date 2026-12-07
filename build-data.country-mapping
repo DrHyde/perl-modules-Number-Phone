@@ -151,23 +151,23 @@ foreach my $tuple (
     [ 672 => ['AQ', 'NF'       ]], # no AQ in libphonenumber
     [ 7   => ['RU', 'KZ'       ]],
 
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     [ 2125288 => 'EH' ], # see https://en.wikipedia.org/wiki/Telephone_numbers_in_Western_Sahara, may overlap with MA (Morocco)
     [ 2125289 => 'EH' ], # see https://en.wikipedia.org/wiki/Telephone_numbers_in_Western_Sahara, may overlap with MA (Morocco)
     [ 262269  => 'YT' ], # Mayotte fixed lines, see https://en.wikipedia.org/wiki/Telephone_numbers_in_France
     [ 262639  => 'YT' ], # Mayotte GSM, see https://en.wikipedia.org/wiki/Telephone_numbers_in_France
 
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     #
     # These regions are reachable both using the country code assigned by ITU
     # and as an area code in another country
     [ 390549  => 'SM', '378'   ], # San Marino in Italian dialling plan, see https://en.wikipedia.org/wiki/Telephone_numbers_in_San_Marino
     [ 35348   => 'GB', '4428'  ], # https://en.wikipedia.org/wiki/Telephone_numbers_in_the_Republic_of_Ireland#Calls_to_Northern_Ireland
 
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     #
     # Vatican City has its own ITU country code (which isn't in use) and is
     # also reachable as an Italian area code. libphonenumber has Italian-style
@@ -221,8 +221,8 @@ foreach my $tuple (
         )
     ),
 
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     [ 5999    => 'CW' ], # Curacao                  https://en.wikipedia.org/wiki/Cura%C3%A7ao
     [ 6189162 => 'CC' ], # Cocos (Keeling) Islands  https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands#Communications
     [ 6189164 => 'CX' ], # Christmas Island         https://en.wikipedia.org/wiki/Telephone_numbers_in_Christmas_Island
@@ -235,15 +235,15 @@ foreach my $tuple (
 
     # see http://en.wikipedia.org/wiki/Telephone_numbers_in_Kazakhstan
     # see https://en.wikipedia.org/wiki/%2B7
-    # checked on 2025-12-10
-    # next check due 2026-12-01 (annually)
+    # checked on 2026-12-07
+    # next check due 2027-12-01 (annually)
     [ 70      => 'KZ' ],   # https://en.wikipedia.org/wiki/Telephone_numbers_in_Russia (corresponding page for KZ isn't crystal clear)
     [ 76      => 'KZ' ],
     [ 77      => 'KZ' ],
 
     # see https://en.wikipedia.org/wiki/Telephone_numbers_in_Kosovo
-    # checked on 2024-12-11
-    # next check due 2026-12-01 (bi-annually)
+    # checked on 2026-12-07
+    # next check due 2028-12-01 (bi-annually)
     #
     # in the Serbian country code ... https://en.wikipedia.org/wiki/Telephone_numbers_in_Serbia#Kosovo
     [ 38128   => 'XK' ],
