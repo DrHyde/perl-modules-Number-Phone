@@ -1,3 +1,8 @@
+4.0014    2026-12-08
+
+- Work-around a bug with how very precise numeric version numbers are
+  handled in PAUSE
+
 4.0013    2026-12-07
 
 - All manually-maintained modules now have the same version number
