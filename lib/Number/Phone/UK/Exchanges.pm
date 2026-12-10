@@ -2,7 +2,8 @@ package Number::Phone::UK::Exchanges;
 
 # automatically generated file, don't edit
 
-our $VERSION = 1.20060823121334;
+# must be a string, see https://github.com/andk/pause/issues/602#issuecomment-7598180322
+our $VERSION = '1.20060823121334';
 our $db = { exchg_positions => {
 CLBER => { lat => 51.491998, long => -0.067551 },
 CLBIS => { lat => 51.520954, long => -0.074109 },
